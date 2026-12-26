@@ -1,0 +1,11 @@
+# ryjin installed from its prebuilt wheels on PyPI (the version this repository pins in
+# pyproject.toml), so no Rust toolchain or build is needed. The hook passes staged Python files
+# to `ryjin --affected` and automatically prefers the target project's `./.venv` over
+# pre-commit's isolated hook environment.
+- id: ryjin
+  name: ryjin
+  description: Run tests affected by staged Python files
+  entry: ryjin --affected
+  language: python
+  types: [python]
+  require_serial: true
