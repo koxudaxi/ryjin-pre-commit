@@ -1,9 +1,9 @@
 [project]
 name = "ryjin-pre-commit"
-version = "0.5.3"
+version = "0.5.4"
 description = "pre-commit hook for ryjin, installed from PyPI"
 requires-python = ">=3.11"
-dependencies = ["ryjin==0.5.3"]
+dependencies = ["ryjin==0.5.4"]
 
 [build-system]
 requires = ["setuptools>=69"]
