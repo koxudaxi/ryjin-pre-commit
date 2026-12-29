@@ -8,7 +8,7 @@ tag of this repository pins the ryjin release of the same version.
 ```yaml
 repos:
   - repo: https://github.com/koxudaxi/ryjin-pre-commit
-    rev: v0.5.10
+    rev: v0.5.11
     hooks:
       - id: ryjin
 ```
